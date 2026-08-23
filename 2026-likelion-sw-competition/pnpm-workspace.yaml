@@ -1,0 +1,4 @@
+# msw 의 postinstall 은 서비스워커 파일을 public/ 으로 복사하는 스크립트인데,
+# public/mockServiceWorker.js 를 저장소에 커밋해 두었으므로 실행할 필요가 없다.
+allowBuilds:
+  msw: false
